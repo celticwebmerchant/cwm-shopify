@@ -249,7 +249,6 @@
     },
     "showcase": {
       "view_product": "Peržiūrėti produktą",
-      "close": "Uždaryti",
       "related_heading": "Susiję deriniai",
       "product_count": {
         "one": "{{ count }} produktas",
@@ -257,8 +256,6 @@
       },
       "product_showcases_heading": "Šiuose deriniuose",
       "position": "{{ current }} iš {{ total }}",
-      "previous": "Ankstesnis",
-      "next": "Kitas",
       "variant_label": "Parinktis",
       "show_all": "Rodyti visus produktus ({{ count }})",
       "back_to": "Grįžti į {{ title }}",

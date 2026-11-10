@@ -239,7 +239,6 @@
     },
     "showcase": {
       "view_product": "Visa produkt",
-      "close": "Stäng",
       "related_heading": "Relaterade looks",
       "product_count": {
         "one": "{{ count }} produkt",
@@ -247,8 +246,6 @@
       },
       "product_showcases_heading": "Finns i dessa looks",
       "position": "{{ current }} av {{ total }}",
-      "previous": "Föregående",
-      "next": "Nästa",
       "variant_label": "Alternativ",
       "show_all": "Visa alla produkter ({{ count }})",
       "back_to": "Tillbaka till {{ title }}",

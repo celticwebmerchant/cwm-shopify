@@ -243,7 +243,6 @@
     },
     "showcase": {
       "view_product": "Виж продукта",
-      "close": "Затвори",
       "related_heading": "Свързани визии",
       "product_count": {
         "one": "{{ count }} продукт",
@@ -251,8 +250,6 @@
       },
       "product_showcases_heading": "Във визиите",
       "position": "{{ current }} от {{ total }}",
-      "previous": "Предишен",
-      "next": "Следващ",
       "variant_label": "Опция",
       "show_all": "Виж всички продукти ({{ count }})",
       "back_to": "Обратно към {{ title }}",

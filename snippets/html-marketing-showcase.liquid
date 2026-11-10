@@ -169,7 +169,7 @@ DEPENDENCIES:
 								class="showcase__popover-close"
 								popovertarget="{{ popover_id }}"
 								popovertargetaction="hide"
-								aria-label="{{ 'marketing.showcase.close' | t }}"
+								aria-label="{{ 'accessibility.close' | t }}"
 							>
 								{%- render 'html-theme-icons', icon: 'close', size: 16 -%}
 							</button>
@@ -252,10 +252,10 @@ DEPENDENCIES:
 							<div class="showcase__popover-nav">
 								<button type="button" class="showcase__popover-step" data-showcase-step="-1">
 									{%- render 'html-theme-icons', icon: 'chevron-left', size: 16 -%}
-									<span>{{ 'marketing.showcase.previous' | t }}</span>
+									<span>{{ 'pagination.previous' | t }}</span>
 								</button>
 								<button type="button" class="showcase__popover-step" data-showcase-step="1">
-									<span>{{ 'marketing.showcase.next' | t }}</span>
+									<span>{{ 'pagination.next' | t }}</span>
 									{%- render 'html-theme-icons', icon: 'chevron-right', size: 16 -%}
 								</button>
 							</div>

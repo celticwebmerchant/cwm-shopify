@@ -239,7 +239,6 @@
     },
     "showcase": {
       "view_product": "Produkt ansehen",
-      "close": "Schließen",
       "related_heading": "Ähnliche Looks",
       "product_count": {
         "one": "{{ count }} Produkt",
@@ -247,8 +246,6 @@
       },
       "product_showcases_heading": "In diesen Looks zu sehen",
       "position": "{{ current }} von {{ total }}",
-      "previous": "Zurück",
-      "next": "Weiter",
       "variant_label": "Option",
       "show_all": "Alle Produkte ansehen ({{ count }})",
       "back_to": "Zurück zu {{ title }}",

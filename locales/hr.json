@@ -249,7 +249,6 @@
     },
     "showcase": {
       "view_product": "Pogledaj proizvod",
-      "close": "Zatvori",
       "related_heading": "Povezani lookovi",
       "product_count": {
         "one": "{{ count }} proizvod",
@@ -257,8 +256,6 @@
       },
       "product_showcases_heading": "U ovim lookovima",
       "position": "{{ current }} od {{ total }}",
-      "previous": "Prethodni",
-      "next": "Sljedeći",
       "variant_label": "Opcija",
       "show_all": "Prikaži sve proizvode ({{ count }})",
       "back_to": "Natrag na {{ title }}",

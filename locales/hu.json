@@ -249,7 +249,6 @@
     },
     "showcase": {
       "view_product": "Termék megtekintése",
-      "close": "Bezárás",
       "related_heading": "Kapcsolódó szettek",
       "product_count": {
         "one": "{{ count }} termék",
@@ -257,8 +256,6 @@
       },
       "product_showcases_heading": "Ezekben a szettekben",
       "position": "{{ current }} / {{ total }}",
-      "previous": "Előző",
-      "next": "Következő",
       "variant_label": "Opció",
       "show_all": "Összes termék megtekintése ({{ count }})",
       "back_to": "Vissza ide: {{ title }}",

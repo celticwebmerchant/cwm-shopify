@@ -306,7 +306,6 @@
     },
     "showcase": {
       "view_product": "Δείτε το προϊόν",
-      "close": "Κλείσιμο",
       "related_heading": "Σχετικά looks",
       "product_count": {
         "one": "{{ count }} προϊόν",
@@ -314,8 +313,6 @@
       },
       "product_showcases_heading": "Σε αυτά τα looks",
       "position": "{{ current }} από {{ total }}",
-      "previous": "Προηγούμενο",
-      "next": "Επόμενο",
       "variant_label": "Επιλογή",
       "show_all": "Δείτε όλα τα προϊόντα ({{ count }})",
       "back_to": "Πίσω σε {{ title }}",

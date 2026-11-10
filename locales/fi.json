@@ -249,7 +249,6 @@
     },
     "showcase": {
       "view_product": "Näytä tuote",
-      "close": "Sulje",
       "related_heading": "Samankaltaiset lookit",
       "product_count": {
         "one": "{{ count }} tuote",
@@ -257,8 +256,6 @@
       },
       "product_showcases_heading": "Näissä lookeissa",
       "position": "{{ current }}/{{ total }}",
-      "previous": "Edellinen",
-      "next": "Seuraava",
       "variant_label": "Vaihtoehto",
       "show_all": "Näytä kaikki tuotteet ({{ count }})",
       "back_to": "Takaisin: {{ title }}",

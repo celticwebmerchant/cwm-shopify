@@ -243,7 +243,6 @@
     },
     "showcase": {
       "view_product": "Xem sản phẩm",
-      "close": "Đóng",
       "related_heading": "Phong cách liên quan",
       "product_count": {
         "one": "{{ count }} sản phẩm",
@@ -251,8 +250,6 @@
       },
       "product_showcases_heading": "Xuất hiện trong các phong cách này",
       "position": "{{ current }} / {{ total }}",
-      "previous": "Trước",
-      "next": "Tiếp",
       "variant_label": "Tùy chọn",
       "show_all": "Xem tất cả sản phẩm ({{ count }})",
       "back_to": "Quay lại {{ title }}",
