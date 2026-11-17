@@ -97,7 +97,10 @@ DEPENDENCIES:
 	}
 
 	function buildURL() {
-		var url = new URL('/recommendations/products', location.origin);
+		// Locale-aware root (/en-int/, /de/, …): a bare "/recommendations/" drops the
+		// prefix and Shopify renders the cards in the primary market/locale (nl, EUR).
+		var root = (window.Shopify && window.Shopify.routes && window.Shopify.routes.root) || '/';
+		var url = new URL(root + 'recommendations/products', location.origin);
 		url.searchParams.set('product_id', productId);
 		url.searchParams.set('limit', limit);
 		url.searchParams.set('section_id', '{{ section.id }}');
