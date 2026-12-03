@@ -270,6 +270,62 @@
         "id": "t_cart_recs_trigger",
         "label": "Recommended products button",
         "default": "View matching products"
+      },
+      {
+        "type": "header",
+        "content": "Gift card"
+      },
+      {
+        "type": "paragraph",
+        "content": "Recipient form on gift card products."
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_toggle",
+        "label": "Toggle label",
+        "default": "Send this gift card to someone else"
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_email",
+        "label": "Recipient email label",
+        "default": "Recipient email"
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_name",
+        "label": "Recipient name label",
+        "default": "Recipient name"
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_message",
+        "label": "Message label",
+        "default": "Personal message"
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_send_on",
+        "label": "Send on label",
+        "default": "Send on"
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_send_on_hint",
+        "label": "Send on hint",
+        "default": "Leave empty to send right after purchase"
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_optional",
+        "label": "Optional suffix",
+        "default": "optional"
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_error_email",
+        "label": "Invalid email error",
+        "default": "Enter a valid email address"
       }
     ]
   },

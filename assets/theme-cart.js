@@ -284,7 +284,14 @@ class CartAPI {
 
       if (!response.ok) {
         const error = await response.json();
-        throw new Error(error.description || 'Failed to add item to cart');
+        const failure = new Error(
+          (typeof error.message === 'string' && error.message) ||
+          (typeof error.description === 'string' && error.description) ||
+          'Failed to add item to cart'
+        );
+        failure.status = response.status;
+        failure.errors = error.errors || (error.description && typeof error.description === 'object' ? error.description : null);
+        throw failure;
       }
 
       const result = await response.json();
@@ -486,7 +493,10 @@ class CartAPI {
    *        checked      → no further action; vinkje state is the feedback
    *
    * Failure fallback: if AJAX throws, the form is submitted natively so
-   * the customer is never stuck.
+   * the customer is never stuck. On a 422 validation response a bubbling,
+   * cancelable `cart:error` CustomEvent is dispatched on the form first with
+   * detail { status, message, errors }; a listener that shows the errors
+   * calls preventDefault() and the native fallback is skipped.
    *
    * Idempotent: safe to call multiple times — listener is attached once
    * via _formsIntercepted. Auto-activated by initializeCart() at the
@@ -538,8 +548,17 @@ class CartAPI {
       } catch (err) {
         console.error('[CartAPI.interceptForms] AJAX add failed:', err);
         this._setButtonState(button, 'error');
-        // Native fallback so customer is not stuck
         if (button) button.disabled = false;
+        if (err.status === 422) {
+          // A listener that shows the error cancels the event; unhandled 422s keep the native fallback
+          const handled = !form.dispatchEvent(new CustomEvent('cart:error', {
+            bubbles: true,
+            cancelable: true,
+            detail: { status: 422, message: err.message, errors: err.errors }
+          }));
+          if (handled) return;
+        }
+        // Native fallback so customer is not stuck
         try { form.submit(); } catch (_) {}
         return;
       }

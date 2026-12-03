@@ -107,6 +107,9 @@ DEPENDENCIES:
 									{%- when 'selling_plans' -%}
 										{%- render 'html-product-selling_plans', product: p -%}
 
+									{%- when 'gift_card' -%}
+										{%- render 'html-product-giftcard', product: p, section: section -%}
+
 									{%- when 'atc' -%}
 										{%- render 'html-product-atc', product: p, full_width: block.settings.full_width, show_quantity: block.settings.show_quantity, show_wishlist: block.settings.show_wishlist -%}
 
@@ -476,6 +479,17 @@ DEPENDENCIES:
 			"name": "Selling plans",
 			"limit": 1,
 			"settings": []
+		},
+		{
+			"type": "gift_card",
+			"name": "Gift card recipient",
+			"limit": 1,
+			"settings": [
+				{
+					"type": "paragraph",
+					"content": "Only shown on gift card products. Texts: Theme settings › Translations › Gift card."
+				}
+			]
 		},
 		{
 			"type": "atc",

@@ -1,0 +1,218 @@
+{%- comment -%}
+  ============================================================================
+  HTML-PRODUCT-GIFTCARD
+  ============================================================================
+  Gift card recipient form: optional "send to someone else" panel that posts
+  Shopify's native gift card recipient line item properties.
+
+  PARAMETERS:
+  - product: {Object} Product object (required, renders only if gift_card?)
+  - section: {Object} Section object (required, used for unique ids)
+
+  FEATURES:
+  - Toggle checkbox; fields stay disabled (not submitted) until checked
+  - Email (required), name, message (200 chars + counter), send-on date
+  - Send-on date limited to today..today+90 days (local date, set in JS)
+  - Hidden __shopify_offset carries the browser timezone offset in minutes
+  - Capture-phase submit guard blocks AJAX add when the email is invalid
+  - Server-side 422 errors arrive via the form's `cart:error` event
+    (dispatched by CartAPI.interceptForms in theme-cart.js)
+
+  STRUCTURE:
+  - [data-product-giftcard] wrapper, initialised once per element
+  - Not wrapped in data-fragment-update, so variant changes keep the input
+  - Texts: theme settings t_giftcard_* (Translations pane)
+  ============================================================================
+{%- endcomment -%}
+
+{%- if product.gift_card? -%}
+  {%- assign gc_id = section.id | append: '-giftcard' -%}
+
+  <div class="product-giftcard" data-product-giftcard>
+    <label class="is-inline product-giftcard__toggle" for="{{ gc_id }}-toggle">
+      <input
+        type="checkbox"
+        id="{{ gc_id }}-toggle"
+        name="properties[__shopify_send_gift_card_to_recipient]"
+        value="on"
+        data-giftcard-toggle
+      >
+      <span>{{ settings.t_giftcard_toggle }}</span>
+    </label>
+
+    <div class="product-giftcard__fields" data-giftcard-fields hidden>
+      <div class="product-giftcard__field">
+        <label for="{{ gc_id }}-email">{{ settings.t_giftcard_email }}</label>
+        <input
+          type="email"
+          id="{{ gc_id }}-email"
+          name="properties[Recipient email]"
+          autocomplete="email"
+          required
+          disabled
+          aria-describedby="{{ gc_id }}-email-error"
+          data-giftcard-field="email"
+        >
+        <div class="product-giftcard__error" id="{{ gc_id }}-email-error" role="alert" data-giftcard-error="email" hidden></div>
+      </div>
+
+      <div class="product-giftcard__field">
+        <label for="{{ gc_id }}-name">{{ settings.t_giftcard_name }} <span class="product-giftcard__optional">({{ settings.t_giftcard_optional }})</span></label>
+        <input
+          type="text"
+          id="{{ gc_id }}-name"
+          name="properties[Recipient name]"
+          autocomplete="off"
+          disabled
+          aria-describedby="{{ gc_id }}-name-error"
+          data-giftcard-field="name"
+        >
+        <div class="product-giftcard__error" id="{{ gc_id }}-name-error" role="alert" data-giftcard-error="name" hidden></div>
+      </div>
+
+      <div class="product-giftcard__field">
+        <label for="{{ gc_id }}-message">{{ settings.t_giftcard_message }} <span class="product-giftcard__optional">({{ settings.t_giftcard_optional }})</span></label>
+        <textarea
+          id="{{ gc_id }}-message"
+          name="properties[Message]"
+          maxlength="200"
+          disabled
+          aria-describedby="{{ gc_id }}-message-error"
+          data-giftcard-field="message"
+        ></textarea>
+        <div class="product-giftcard__meta">
+          <span class="product-giftcard__counter" data-giftcard-counter>0 / 200</span>
+        </div>
+        <div class="product-giftcard__error" id="{{ gc_id }}-message-error" role="alert" data-giftcard-error="message" hidden></div>
+      </div>
+
+      <div class="product-giftcard__field">
+        <label for="{{ gc_id }}-send-on">{{ settings.t_giftcard_send_on }} <span class="product-giftcard__optional">({{ settings.t_giftcard_optional }})</span></label>
+        <input
+          type="date"
+          id="{{ gc_id }}-send-on"
+          name="properties[Send on]"
+          disabled
+          aria-describedby="{{ gc_id }}-send-on-hint {{ gc_id }}-send-on-error"
+          data-giftcard-field="send_on"
+        >
+        <div class="product-giftcard__meta">
+          <span id="{{ gc_id }}-send-on-hint">{{ settings.t_giftcard_send_on_hint }}</span>
+        </div>
+        <div class="product-giftcard__error" id="{{ gc_id }}-send-on-error" role="alert" data-giftcard-error="send_on" hidden></div>
+      </div>
+
+      <input type="hidden" name="properties[__shopify_offset]" value="0" disabled data-giftcard-offset>
+    </div>
+
+    <div class="product-giftcard__error" role="alert" data-giftcard-error="base" hidden></div>
+  </div>
+
+  <script>
+    (function () {
+      var MAX_DAYS = 90;
+
+      function pad(n) { return n < 10 ? '0' + n : String(n); }
+      function isoDate(d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+
+      function init(root) {
+        if (root.dataset.giftcardReady) return;
+        root.dataset.giftcardReady = 'true';
+
+        var form = root.closest('form');
+        var toggle = root.querySelector('[data-giftcard-toggle]');
+        var fields = root.querySelector('[data-giftcard-fields]');
+        var offset = root.querySelector('[data-giftcard-offset]');
+        var counter = root.querySelector('[data-giftcard-counter]');
+        var inputs = {};
+        var slots = {};
+        root.querySelectorAll('[data-giftcard-field]').forEach(function (el) { inputs[el.dataset.giftcardField] = el; });
+        root.querySelectorAll('[data-giftcard-error]').forEach(function (el) { slots[el.dataset.giftcardError] = el; });
+
+        function clearError(key) {
+          var slot = slots[key];
+          if (slot) { slot.textContent = ''; slot.hidden = true; }
+          if (inputs[key]) {
+            inputs[key].classList.remove('is-invalid');
+            inputs[key].removeAttribute('aria-invalid');
+          }
+        }
+
+        function clearErrors() { Object.keys(slots).forEach(clearError); }
+
+        function showError(key, text) {
+          var slot = slots[key];
+          if (!slot) return false;
+          slot.textContent = text;
+          slot.hidden = false;
+          if (inputs[key]) {
+            inputs[key].classList.add('is-invalid');
+            inputs[key].setAttribute('aria-invalid', 'true');
+          }
+          return true;
+        }
+
+        function updateCounter() {
+          counter.textContent = inputs.message.value.length + ' / ' + inputs.message.maxLength;
+        }
+
+        function sync() {
+          var on = toggle.checked;
+          fields.hidden = !on;
+          Object.keys(inputs).forEach(function (key) { inputs[key].disabled = !on; });
+          offset.disabled = !on;
+          if (!on) clearErrors();
+        }
+
+        var today = new Date();
+        var last = new Date(today.getFullYear(), today.getMonth(), today.getDate() + MAX_DAYS);
+        inputs.send_on.min = isoDate(today);
+        inputs.send_on.max = isoDate(last);
+        offset.value = String(today.getTimezoneOffset());
+
+        toggle.addEventListener('change', sync);
+        inputs.message.addEventListener('input', updateCounter);
+        Object.keys(inputs).forEach(function (key) {
+          inputs[key].addEventListener('input', function () { clearError(key); clearError('base'); });
+        });
+        sync();
+        updateCounter();
+
+        if (!form) return;
+
+        form.addEventListener('submit', function (event) {
+          if (!toggle.checked || inputs.email.checkValidity()) return;
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          showError('email', {{ settings.t_giftcard_error_email | json }});
+          inputs.email.focus();
+        }, true);
+
+        form.addEventListener('cart:error', function (event) {
+          var detail = event.detail || {};
+          var errors = detail.errors || {};
+          var shown = false;
+          var first = null;
+          clearErrors();
+          Object.keys(errors).forEach(function (key) {
+            var messages = Array.isArray(errors[key]) ? errors[key].join(', ') : String(errors[key]);
+            if (showError(key, messages)) {
+              shown = true;
+              if (!first) first = inputs[key];
+            }
+          });
+          if (!shown && detail.message) shown = showError('base', detail.message);
+          if (shown) event.preventDefault();
+          if (first) first.focus();
+        });
+      }
+
+      function initAll(scope) {
+        (scope || document).querySelectorAll('[data-product-giftcard]').forEach(init);
+      }
+
+      initAll();
+      document.addEventListener('shopify:section:load', function (event) { initAll(event.target); });
+    })();
+  </script>
+{%- endif -%}

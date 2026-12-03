@@ -24,6 +24,7 @@
 //  10. Product Payments        (.product-payments)
 //  11. Product Trust           (.product-trust)
 //  12. Product Gallery         (.product-gallery)
+//  13. Product Gift Card       (.product-giftcard)
 //
 // ============================================================================
 
@@ -1020,6 +1021,69 @@ body.has-gallery-fullscreen {
   .shopify-section-header,
   [class*="header"],
   header { z-index: 0 !important; }
+}
+
+
+// ============================================================================
+// 13. PRODUCT GIFT CARD
+// ============================================================================
+// Used in html-product-giftcard.liquid
+// Conditional snippet — only rendered on gift card products
+// Inputs, textarea, checkbox and label come from theme-ui.scss (section 6)
+
+.product-giftcard {
+  --giftcard-panel-bg: var(--theme-color-grey);
+  --giftcard-panel-pad: 1em;
+  --giftcard-field-gap: 0.8em;
+
+  padding: var(--giftcard-panel-pad);
+  background: var(--giftcard-panel-bg);
+
+  &__toggle {
+    font-weight: 500;
+
+    input[type="checkbox"]:not(:checked) { border-color: rgba(17, 17, 17, 0.3); }
+  }
+
+  &__fields {
+    display: grid;
+    gap: var(--giftcard-field-gap);
+    margin-top: var(--giftcard-panel-pad);
+
+    &[hidden] { display: none; }
+  }
+
+  &__field {
+    input,
+    textarea { width: 100%; }
+
+    textarea { min-height: 5em; }
+
+    .is-invalid { border-color: var(--theme-color-error); }
+  }
+
+  &__optional {
+    font-weight: 400;
+    opacity: 0.6;
+  }
+
+  &__meta {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0.3em;
+    font-size: 0.8em;
+    opacity: 0.6;
+  }
+
+  &__counter { margin-left: auto; }
+
+  &__error {
+    margin-top: 0.3em;
+    font-size: 0.85em;
+    color: var(--theme-color-error);
+
+    &[hidden] { display: none; }
+  }
 }
 
 
