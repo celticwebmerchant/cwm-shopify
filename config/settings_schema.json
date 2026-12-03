@@ -326,6 +326,104 @@
         "id": "t_giftcard_error_email",
         "label": "Invalid email error",
         "default": "Enter a valid email address"
+      },
+      {
+        "type": "header",
+        "content": "Gift card page"
+      },
+      {
+        "type": "paragraph",
+        "content": "Texts on the gift card page opened from the gift card email. Placeholders: [value], [date], [name]."
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_page_title",
+        "label": "Page title",
+        "default": "Your gift card of [value]"
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_page_balance_label",
+        "label": "Balance label",
+        "default": "Balance"
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_page_initial_value",
+        "label": "Initial value line",
+        "default": "of [value]"
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_page_valid_until",
+        "label": "Valid until line",
+        "default": "valid until [date]"
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_page_expired",
+        "label": "Expired badge",
+        "default": "This gift card has expired"
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_page_disabled",
+        "label": "Disabled badge",
+        "default": "This gift card is no longer active"
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_page_for",
+        "label": "Recipient line",
+        "default": "For [name]"
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_page_from",
+        "label": "Sender line",
+        "default": "from [name]"
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_page_code_label",
+        "label": "Code label",
+        "default": "Your code"
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_page_copy",
+        "label": "Copy button",
+        "default": "Copy code"
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_page_copied",
+        "label": "Copied status",
+        "default": "Code copied"
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_page_how_to",
+        "label": "How to use",
+        "default": "Enter the code at checkout. Your balance stays on the card until it is fully used."
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_page_shop",
+        "label": "Shop button",
+        "default": "Go to the shop"
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_page_qr_alt",
+        "label": "QR code alt text",
+        "default": "QR code for this gift card"
+      },
+      {
+        "type": "text",
+        "id": "t_giftcard_page_wallet_alt",
+        "label": "Apple Wallet alt text",
+        "default": "Add to Apple Wallet"
       }
     ]
   },

@@ -1,0 +1,237 @@
+// ============================================================================
+// TEMPLATE-GIFTCARD.SCSS
+// Gift card page (templates/gift_card.liquid, layout/giftcard.liquid)
+// Tokens and button basics come from theme-ui.
+// ============================================================================
+
+.giftcard-page {
+  --gc-width: 34em;
+  --gc-card-bg: var(--theme-color-green);
+  --gc-card-radius: 0.9em;
+  --gc-page-bg: var(--theme-color-grey);
+  --gc-gap: 1.4em;
+  --radius: var(--radius-sm);
+
+  min-height: 100vh;
+  padding: 2.5em 1.2em;
+  background: var(--gc-page-bg);
+}
+
+.gc {
+  display: grid;
+  gap: var(--gc-gap);
+  max-width: var(--gc-width);
+  margin: 0 auto;
+}
+
+// --- Card ------------------------------------------------------------------
+
+.gc-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  aspect-ratio: 1.586;
+  padding: 1.4em;
+  border-radius: var(--gc-card-radius);
+  background: var(--gc-card-bg);
+  color: #e8ecd9;
+  box-shadow: 0 1.2em 2.4em -1em rgba(17, 17, 17, 0.45);
+}
+
+.gc-card__logo svg {
+  width: 46%;
+  height: auto;
+}
+
+.gc-card__value {
+  align-self: flex-end;
+  margin: 0;
+  text-align: right;
+  font-family: var(--theme-font-family-serif);
+  font-size: 1.8em;
+  line-height: 1;
+}
+
+.gc--inactive .gc-card {
+  filter: grayscale(1);
+  opacity: 0.55;
+}
+
+// --- Balance ---------------------------------------------------------------
+
+.gc-balance {
+  display: grid;
+  text-align: center;
+}
+
+.gc-balance__label,
+.gc-code__label {
+  font-size: 0.7em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.6;
+}
+
+.gc-balance__value {
+  font-family: var(--theme-font-family-serif);
+  font-size: 2.4em;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.gc-balance__meta {
+  font-size: 0.7em;
+  opacity: 0.6;
+}
+
+.gc-badge {
+  justify-self: center;
+  padding: 0.3em 0.8em;
+  border-radius: var(--radius-sm);
+  background: var(--theme-color-error);
+  color: var(--theme-color-white);
+  font-size: 0.7em;
+}
+
+// --- Personal --------------------------------------------------------------
+
+.gc-personal {
+  padding: 1.2em 1.4em;
+  border-left: 3px solid var(--theme-color-green);
+  background: var(--theme-color-white);
+}
+
+.gc-personal__to {
+  font-weight: 700;
+
+  span {
+    font-weight: 400;
+    opacity: 0.6;
+  }
+}
+
+.gc-personal__to + .gc-personal__message {
+  margin-top: 0.4em;
+}
+
+.gc-personal__message {
+  font-family: var(--theme-font-family-serif);
+  font-size: 1.05em;
+  line-height: 1.5;
+}
+
+// --- Code ------------------------------------------------------------------
+
+.gc-code {
+  display: grid;
+  gap: 0.6em;
+  padding: 1.2em 1.4em;
+  background: var(--theme-color-white);
+}
+
+.gc-code__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8em;
+}
+
+.gc-code__value {
+  font-family: inherit;
+  font-size: 1.15em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  overflow-wrap: anywhere;
+}
+
+.gc-code__copy[hidden] {
+  display: none;
+}
+
+.gc-code__status {
+  min-height: 1.6em;
+  font-size: 0.75em;
+  color: var(--theme-color-success);
+
+  &:empty {
+    display: none;
+  }
+}
+
+.gc-code__extra {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  padding-top: 0.6em;
+  border-top: 1px solid #eee;
+}
+
+.gc-qr {
+  width: 72px;
+  height: 72px;
+
+  img,
+  canvas {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.gc-wallet img {
+  width: 120px;
+  height: 40px;
+}
+
+// --- Footer ----------------------------------------------------------------
+
+.gc-howto {
+  font-size: 0.8em;
+  text-align: center;
+  opacity: 0.75;
+}
+
+.gc-shop {
+  background: var(--theme-color-green);
+  border-color: var(--theme-color-green);
+  font-weight: 600;
+}
+
+// --- Print: card, balance, code, QR and message on one page -----------------
+
+@media print {
+  @page {
+    margin: 1.5cm;
+  }
+
+  .giftcard-page {
+    min-height: 0;
+    padding: 0;
+    background: var(--theme-color-white);
+  }
+
+  .gc {
+    max-width: 100%;
+  }
+
+  .gc-card {
+    box-shadow: none;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .gc-code__copy,
+  .gc-code__status,
+  .gc-wallet,
+  .gc-howto,
+  .gc-shop {
+    display: none !important;
+  }
+
+  .gc-personal,
+  .gc-code,
+  .gc-card {
+    break-inside: avoid;
+  }
+}

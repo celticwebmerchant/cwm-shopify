@@ -1,0 +1,57 @@
+{%- comment -%}
+  ============================================================================
+  GIFTCARD LAYOUT
+  ============================================================================
+  Bare shell for templates/gift_card.liquid: head, fonts, stylesheets, no
+  header, footer or theme JS.
+
+  FEATURES:
+  - Gift card pages are served from checkout.shopify.com, not the shop domain:
+    keep every link absolute (shop.url), no relative or route-based URLs
+  - Fonts: html-theme-fonts inside a style tag (same source as theme.liquid)
+  - Page title from settings.t_giftcard_page_title, [value] = balance
+  - noindex: the page is private to the gift card holder
+  ============================================================================
+{%- endcomment -%}
+
+{%- liquid
+  assign page_title = shop.name
+  if gift_card
+    assign formatted_balance = gift_card.balance | money_without_trailing_zeros | strip_html
+    assign page_title = settings.t_giftcard_page_title | replace: '[value]', formatted_balance | append: ' – ' | append: shop.name
+  endif
+-%}
+
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="robots" content="noindex">
+
+    {%- if settings.favicon != blank -%}
+      <link rel="icon" type="image/png" href="{{ settings.favicon | image_url: width: 32, height: 32 }}">
+    {%- endif -%}
+
+    <link rel="preload" href="{{ 'AbsaraSansPro-Regular.woff2' | asset_url }}" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ 'AbsaraSansPro-Bold.woff2' | asset_url }}" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ 'AbsaraPro-Regular.woff2' | asset_url }}" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ 'AbsaraPro-Medium.woff2' | asset_url }}" as="font" type="font/woff2" crossorigin>
+
+    <title>{{ page_title | escape }}</title>
+
+    {% style %}
+      {%- render 'html-theme-fonts' -%}
+    {% endstyle %}
+
+    {{ 'theme-ui.min.css' | asset_url | stylesheet_tag }}
+    {{ 'template-giftcard.min.css' | asset_url | stylesheet_tag }}
+
+    {{ content_for_header }}
+  </head>
+
+  <body class="giftcard-page">
+    {{ content_for_layout }}
+  </body>
+</html>
