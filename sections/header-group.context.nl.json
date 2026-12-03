@@ -14,10 +14,10 @@
   "parent": "header-group.json",
   "sections": {
     "block_header_callout_AGfLm9": {
-      "disabled": true,
+      "disabled": false,
       "settings": {
-        "heading": "Fantasy Fest",
-        "countdown_end_date": "2026-10-10",
+        "heading": "Archeon Midwinter Fair",
+        "countdown_end_date": "2026-12-12",
         "countdown_message": ""
       },
       "blocks": {

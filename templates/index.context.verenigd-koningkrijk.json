@@ -17,11 +17,11 @@
       "type": "block-marketing-testimonials",
       "disabled": false,
       "settings": {
-        "header-28ef420d76eda9a664dd7802680f1a08": null,
+        "header-5afb19e83ae2abf3a43063a3f84bd7eb": null,
         "heading": "",
         "subheading": "",
         "text_align": "center",
-        "header-d8be2cf076a010bc44f06dda000d740a": null,
+        "header-ca0b10b500864e80269e14681f435948": null,
         "alignment": "center",
         "quote_style": "boxed",
         "display_mode": "grid",
@@ -29,7 +29,7 @@
         "slider_pagination": false,
         "slider_autoplay": false,
         "slider_autoplay_speed": 5,
-        "header-9e990efbda798decba3f5f30a61dbe1f": null,
+        "header-081cde4114784e71cfe4a6426bc9875d": null,
         "width": "is-align-wide",
         "columns_desktop": 2,
         "columns_tablet": 2,
@@ -38,11 +38,11 @@
         "padding_block": 3,
         "anchor": "",
         "custom_class": "",
-        "header-a3f603cd2c164818168f55efd80d5d19": null,
+        "header-bd3d226ce5059ec63273bfa694d10958": null,
         "background_color": "",
         "text_color": "",
-        "header-907c83a23e2a919a96604a203c711d37": null,
-        "paragraph-61f308e5fe44b01c8a1c57be99e7ea9e": null
+        "header-87affc1f1dbb203f594e45bed8466638": null,
+        "paragraph-f5f670a4f15a677b72659e05278f3b7a": null
       },
       "blocks": {
         "testimonial_fFDRz": {
@@ -88,13 +88,13 @@
     },
     "block_marketing_cover_EyVVzr": {
       "settings": {
-        "image": "shopify://shop_images/Banner_BlackNovember_Zwaarden_Nov2026.jpg",
+        "image": "shopify://shop_images/Banner_Kerst2_Nov2026.jpg",
         "focus_x": 50
       },
       "blocks": {
         "button_nXdQMm": {
           "settings": {
-            "url": "shopify://collections/zwaard-kopen"
+            "url": "shopify://collections/yule-cadeaus"
           }
         }
       }

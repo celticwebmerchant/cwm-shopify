@@ -26,9 +26,9 @@
         "usp-2": {
           "type": "usp",
           "settings": {
-            "text": "Voor 20:30 verzonden (PostNL, DPD, GLS)",
+            "text": "Voor 20:00 verzonden (PostNL, DPD, GLS)",
             "link": "",
-            "title": "Voor 20:30 verzonden (PostNL, DPD, GLS)",
+            "title": "Voor 20:00 verzonden (PostNL, DPD, GLS)",
             "icon": "stopwatch"
           }
         },

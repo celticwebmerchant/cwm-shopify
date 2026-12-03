@@ -25,7 +25,7 @@
         "usp-2": {
           "type": "usp",
           "settings": {
-            "text": "Voor 20:30 verzonden",
+            "text": "Voor 20:00 verzonden",
             "link": "",
             "icon": "none"
           }
@@ -1524,8 +1524,8 @@
         "string_LHGkTc": {
           "type": "string",
           "settings": {
-            "title": "Please check this box to confirm to receive promotional marketing emails.",
-            "replacement": "Vink dit vakje aan om te bevestigen dat je marketingmails wilt ontvangen."
+            "title": "Check this box to confirm that we may send you marketing emails (required).",
+            "replacement": "Vink dit vakje aan om te bevestigen dat we je marketing e-mails mogen sturen (noodzakelijk)"
           }
         },
         "string_bzhmmm": {

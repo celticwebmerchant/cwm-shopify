@@ -1,0 +1,197 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "product-form": {
+      "type": "block-product-form",
+      "blocks": {
+        "rating_CMxGnn": {
+          "type": "rating",
+          "settings": {
+            "scroll_target": "#reviews",
+            "show_count": true,
+            "size": 16,
+            "show_brand": false
+          }
+        },
+        "heading_RX6EDQ": {
+          "type": "heading",
+          "settings": {
+            "show_vendor": true
+          }
+        },
+        "description_anaepP": {
+          "type": "description",
+          "settings": {
+            "truncate": false,
+            "words": 65,
+            "read_more_target": ""
+          }
+        },
+        "price_zBizDd": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker_FRRdBk": {
+          "type": "variant_picker",
+          "settings": {
+            "threshold_dropdown": 10
+          }
+        },
+        "atc_LyVFKC": {
+          "type": "atc",
+          "settings": {
+            "full_width": true,
+            "show_quantity": true,
+            "show_wishlist": true
+          }
+        },
+        "trust_payments_Lra8px": {
+          "type": "trust_payments",
+          "settings": {
+            "method_1": "ideal",
+            "method_2": "visa",
+            "method_3": "mastercard",
+            "method_4": "paypal",
+            "method_5": "klarna",
+            "method_6": "none",
+            "method_7": "none",
+            "method_8": "none",
+            "method_9": "none",
+            "method_10": "none"
+          }
+        },
+        "trust_usps_dMe7Mk": {
+          "type": "trust_usps",
+          "settings": {
+            "item_1_text": "Niet goed? Geld terug binnen 2 werkdagen",
+            "item_1_url": "shopify://pages/niet-goed-geld-terug",
+            "item_2_text": "Wij verzenden wereldwijd",
+            "item_2_url": "shopify://pages/wereldwijde-verzending",
+            "item_3_text": "Levenslange garantie op onze producten",
+            "item_3_url": "shopify://pages/footer-usp-4",
+            "item_4_text": "",
+            "item_4_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "rating_CMxGnn",
+        "heading_RX6EDQ",
+        "description_anaepP",
+        "price_zBizDd",
+        "variant_picker_FRRdBk",
+        "atc_LyVFKC",
+        "trust_payments_Lra8px",
+        "trust_usps_dMe7Mk"
+      ],
+      "settings": {
+        "product": "",
+        "width": "alignwide",
+        "block_gap": 0.8,
+        "background_color": "#ffffff",
+        "text_color": "#111111"
+      }
+    },
+    "block_product_recommended_afRGwD": {
+      "type": "block-product-recommended",
+      "disabled": true,
+      "name": "Recommended products",
+      "settings": {
+        "heading": "",
+        "max_products": 8,
+        "hide_out_of_stock": true,
+        "display_mode": "grid",
+        "slider_navigation": true,
+        "slider_pagination": false,
+        "slider_autoplay": false,
+        "slider_autoplay_speed": 5,
+        "card_layout": "horizontal",
+        "card_sizing": "regular",
+        "image_ratio": "portrait",
+        "show_secondary_image": true,
+        "show_rating": false,
+        "show_vendor": false,
+        "show_badges": false,
+        "show_stock": true,
+        "show_delivery": true,
+        "quick_add": true,
+        "width": "alignwide",
+        "grid_columns": 3,
+        "grid_columns_tablet": 3,
+        "grid_columns_mobile": 1,
+        "padding_block": 4,
+        "anchor": "",
+        "custom_class": "",
+        "background_color": "#f5f5f5",
+        "text_color": "#111111"
+      }
+    },
+    "product-discovery": {
+      "type": "block-product-discovery",
+      "settings": {
+        "heading": "",
+        "limit": 4,
+        "card_layout": "vertical",
+        "image_ratio": "portrait",
+        "show_secondary_image": true,
+        "show_rating": false,
+        "show_vendor": false,
+        "show_badges": false,
+        "quick_add": false,
+        "width": "alignwide",
+        "grid_columns": 4,
+        "grid_columns_tablet": 3,
+        "grid_columns_mobile": 2,
+        "padding_block": 3,
+        "anchor": "",
+        "custom_class": "",
+        "background_color": "#f8f8f8",
+        "text_color": "#111111"
+      }
+    },
+    "product-blog": {
+      "type": "block-product-blogs",
+      "settings": {
+        "heading": "",
+        "read_more_text": "",
+        "width": "align",
+        "padding_block": 3,
+        "anchor": "",
+        "custom_class": "",
+        "background_color": "#f8f8f8",
+        "text_color": "#111111",
+        "knowledge_background_color": "#0f1f38",
+        "knowledge_text_color": "#ffffff",
+        "tips_background_color": "",
+        "tips_text_color": ""
+      }
+    },
+    "block_product_reviews_keNkJP": {
+      "type": "block-product-reviews",
+      "name": "Reviews",
+      "settings": {
+        "width": "align",
+        "padding_block": 4,
+        "anchor": "reviews",
+        "custom_class": "",
+        "background_color": "#f8f8f8",
+        "text_color": "#111111"
+      }
+    }
+  },
+  "order": [
+    "product-form",
+    "block_product_recommended_afRGwD",
+    "product-discovery",
+    "product-blog",
+    "block_product_reviews_keNkJP"
+  ]
+}

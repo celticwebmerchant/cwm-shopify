@@ -17,42 +17,42 @@
       "type": "block-marketing-media-text",
       "disabled": true,
       "settings": {
-        "header-5a8288664d89b564a41a6b6312ab4805": null,
+        "header-5c582898240c23ed620994537367e144": null,
         "heading": "",
         "subheading": "",
         "text_align": "center",
-        "header-29525a0e4bac63bec977229014b53661": null,
+        "header-296e721a50248c415588f812ddb1074e": null,
         "width": "is-align",
         "padding_block": 3,
         "anchor": "",
         "custom_class": "",
-        "header-1d6048b205ecb05d54c1b42b368f28fd": null,
+        "header-2424d8f32d169f39794a3fba4a405b12": null,
         "background_color": "",
         "text_color": "",
-        "header-d592c39a550ed4ca5492d72d1d09bde2": null,
-        "paragraph-4e420564e213f0f3ead5c1af21b91205": null
+        "header-8c87899406cdafbecd383c7be9ba3567": null,
+        "paragraph-2fbf0355519544018531e348c349f849": null
       },
       "blocks": {
         "image_text_Yan43": {
           "type": "image_text",
           "disabled": false,
           "settings": {
-            "header-0f5f6e54f2446ff0fca2f7e76fec390b": null,
+            "header-2d0bffcce811eaa5b55285ee3669e3aa": null,
             "heading": "Vacature magazijnmedewerker ecommerce",
             "text": "<p>Heb jij een passie voor Vikingen, middeleeuwen, reenactment of historische festivals? En steek je graag je handen uit de mouwen? Dan zoeken wij jou!<br/><br/></p>",
             "cta_text": "Lees verder",
             "cta_url": "shopify://pages/vacatures",
             "cta_style": "primary",
-            "header-dcad81b5731221da16b0c0c98f571d4c": null,
+            "header-093bf0e5770666c7e944e5d23ce728c0": null,
             "image": "shopify://shop_images/DSC04118_cf3484d1-f7b0-45ea-a8a6-7049962f2993.jpg",
             "image_height": "portrait",
             "focus_x": 25,
             "focus_y": 30,
-            "header-0d349fe69751075b62590217a0552299": null,
+            "header-4cbd73fa886668c9c275c96e79ce0683": null,
             "image_position": "left",
             "image_width": "40",
             "vertical_alignment": "center",
-            "header-5e4dbc0e8f17cd762348b0c0fff3a1b9": null,
+            "header-b597f5535263ef14c39e04995c923251": null,
             "background_color": "#0f1f38",
             "text_color": "#f8f8f8",
             "button_color": "",
@@ -67,48 +67,16 @@
     },
     "block_marketing_cover_EyVVzr": {
       "settings": {
-        "image": "shopify://shop_images/Banner_BlackNovember_Zwaarden_Nov2026.jpg",
+        "image": "shopify://shop_images/Banner_Kerst2_Nov2026.jpg",
         "focus_x": 50
       },
       "blocks": {
         "button_nXdQMm": {
           "settings": {
-            "url": "shopify://collections/zwaard-kopen"
+            "url": "shopify://collections/yule-cadeaus"
           }
         }
       }
-    },
-    "block_marketing_grid_eKTaaA": {
-      "settings": {},
-      "blocks": {
-        "banner_VFAke": {
-          "type": "banner",
-          "disabled": false,
-          "settings": {
-            "header-7c668be3c1128c0b2c47c13f18c75c2e": null,
-            "label": "Vacatures",
-            "heading": "Wij zoeken jou!",
-            "text": "",
-            "link_url": "shopify://pages/vacatures",
-            "header-3c6a9d6759965373da4194524e1806a9": null,
-            "image": "shopify://shop_images/DSC06560_ef3662c0-ef5b-4f7d-8593-4b73e50bdeec.jpg",
-            "focus_x": 50,
-            "focus_y": 50,
-            "overlay": "light",
-            "header-2e3ba22379c3f529839a4d26e48c51f5": null,
-            "design": "blue"
-          }
-        }
-      },
-      "block_order": [
-        "banner_VFAke",
-        "banner_4b4ywQ",
-        "banner_PH6hGr",
-        "banner_9aKPPM",
-        "banner_gMVXQH",
-        "banner_qUNK67",
-        "banner_8pmcRb"
-      ]
     },
     "block_marketing_grid_93tkDC": {
       "settings": {},
@@ -155,6 +123,43 @@
       "blocks": {},
       "block_order": [
         "image_text_xddkDV"
+      ]
+    },
+    "block_marketing_grid_eKTaaA": {
+      "settings": {},
+      "blocks": {
+        "banner_VFAke": {
+          "type": "banner",
+          "disabled": false,
+          "settings": {
+            "header-52ebaf2d5b786a2d16368c1b14eda6a4": null,
+            "label": "Vacatures",
+            "heading": "Wij zoeken jou!",
+            "text": "",
+            "link_url": "shopify://pages/vacatures",
+            "header-e7136683ac80104b9e80d53a0cd0b936": null,
+            "image": "shopify://shop_images/DSC06560_ef3662c0-ef5b-4f7d-8593-4b73e50bdeec.jpg",
+            "focus_x": 50,
+            "focus_y": 50,
+            "overlay": "light",
+            "header-2fbab695fe0fcf1271348d2ca1b3d6cf": null,
+            "design": "blue"
+          }
+        },
+        "banner_qUNK67": {
+          "disabled": false,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "banner_q8WxPr",
+        "banner_qUNK67",
+        "banner_4b4ywQ",
+        "banner_PH6hGr",
+        "banner_VFAke",
+        "banner_9aKPPM",
+        "banner_gMVXQH",
+        "banner_8pmcRb"
       ]
     }
   },

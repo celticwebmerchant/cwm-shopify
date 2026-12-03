@@ -29,7 +29,7 @@
       "name": "Cover",
       "settings": {
         "subheading": "Cadeautips",
-        "heading": "Vier de kerst!",
+        "heading": "Yule",
         "text": "",
         "image": "shopify://shop_images/Banner_Kerst_Nov2026.webp",
         "focus_x": 50,
@@ -45,13 +45,43 @@
         "custom_class": ""
       }
     },
+    "block_marketing_products_mEpeQx": {
+      "type": "block-marketing-products",
+      "name": "Products",
+      "settings": {
+        "collection": "yule-cadeaus",
+        "heading": "Geef iets bijzonders deze Yule",
+        "card_layout": "vertical",
+        "image_ratio": "portrait",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_badges": true,
+        "show_rating": true,
+        "quick_add": false,
+        "max_products": 24,
+        "only_available": true,
+        "visible_rows": 1,
+        "show_more_text": "",
+        "show_less_text": "",
+        "width": "is-align-wide",
+        "columns_desktop": 4,
+        "columns_tablet": 3,
+        "columns_mobile": 2,
+        "grid_gap": 0.2,
+        "padding_block": 3,
+        "anchor": "",
+        "custom_class": "",
+        "background_color": "#243406",
+        "text_color": "#ffffff"
+      }
+    },
     "block_marketing_grid_Jr7BnT": {
       "type": "block-marketing-grid",
       "blocks": {
         "banner_TDec4P": {
           "type": "banner",
           "settings": {
-            "label": "",
+            "label": "Blog",
             "heading": "Yule: Het feest van de Wedergeboorte",
             "text": "",
             "link_url": "shopify://blogs/vikingen/get-the-look-luxe-viking-vrouw-yule-freydis",
@@ -62,10 +92,66 @@
             "design": "green"
           }
         },
+        "banner_LyqxJd": {
+          "type": "banner",
+          "settings": {
+            "label": "Blog",
+            "heading": "Cadeaus geven als een Viking",
+            "text": "<p>Eer, Trouw en de Ringgevers</p>",
+            "link_url": "shopify://blogs/cultuur-spiritualiteit/pagan-symboliek-arm-ringen-armbanden",
+            "image": "shopify://shop_images/DSC05514.png",
+            "focus_x": 50,
+            "focus_y": 50,
+            "overlay": "medium",
+            "design": "green"
+          }
+        },
+        "banner_UNEFkd": {
+          "type": "banner",
+          "settings": {
+            "label": "Blog",
+            "heading": "De Winter-zonnewende",
+            "text": "<p>Een keerpunt in de duisternis</p>",
+            "link_url": "shopify://blogs/cultuur-spiritualiteit/de-winterzonnewende-een-keerpunt-in-de-duisternis",
+            "image": "shopify://shop_images/DSC06386_e8aafee7-da33-485d-8c2c-2ead4f667e2c.jpg",
+            "focus_x": 50,
+            "focus_y": 50,
+            "overlay": "medium",
+            "design": "green"
+          }
+        },
+        "banner_jg9rPL": {
+          "type": "banner",
+          "settings": {
+            "label": "Blog",
+            "heading": "Yule Rituelen",
+            "text": "<p>Offers, Eden en het Heilige Banket</p>",
+            "link_url": "shopify://blogs/vikingen/get-the-look-luxe-viking-vrouw-yule-freydis",
+            "image": "shopify://shop_images/Sinterklaas_Wodan_1_b94fcad6-3f30-488d-895d-e5ad8098e7df.jpg",
+            "focus_x": 50,
+            "focus_y": 50,
+            "overlay": "medium",
+            "design": "green"
+          }
+        },
+        "banner_4nfC3V": {
+          "type": "banner",
+          "settings": {
+            "label": "Blog",
+            "heading": "Bezield Metaal en Sprekend Hout:",
+            "text": "<p>De Personificatie van Viking-voorwerpen</p>",
+            "link_url": "shopify://blogs/cultuur-spiritualiteit/pagan-symboliek-arm-ringen-armbanden",
+            "image": "shopify://shop_images/DSC07290-bewerkt_1.jpg",
+            "focus_x": 50,
+            "focus_y": 50,
+            "overlay": "medium",
+            "design": "green"
+          }
+        },
         "banner_zTyfdr": {
           "type": "banner",
           "settings": {
-            "label": "",
+            "label": "Blog",
             "heading": "Cadeaus geven: zo pagan!",
             "text": "",
             "link_url": "shopify://blogs/cultuur-spiritualiteit/cadeaus-geven-tijdens-de-feestdagen-zo-pagan",
@@ -76,28 +162,14 @@
             "design": "green"
           }
         },
-        "banner_UNEFkd": {
+        "banner_Y6DdUx": {
           "type": "banner",
           "settings": {
-            "label": "",
-            "heading": "Zo belangrijk zijn drinkhoorns",
-            "text": "",
-            "link_url": "shopify://blogs/cultuur-spiritualiteit/pagan-symboliek-drinkhoorns",
-            "image": "shopify://shop_images/DSC03309_0c5d277f-c6a9-436f-b17b-3d9316d66464.jpg",
-            "focus_x": 50,
-            "focus_y": 50,
-            "overlay": "medium",
-            "design": "green"
-          }
-        },
-        "banner_LyqxJd": {
-          "type": "banner",
-          "settings": {
-            "label": "",
-            "heading": "Toon jouw verbondenheid",
-            "text": "",
+            "label": "Blog",
+            "heading": "De Pagan herkomst van Sinterklaas",
+            "text": "<p>Van Wodan naar Goedheiligman</p>",
             "link_url": "shopify://blogs/cultuur-spiritualiteit/pagan-symboliek-arm-ringen-armbanden",
-            "image": "shopify://shop_images/DSC07019_be950d5f-6234-43b4-af9d-c75466c4caa7.jpg",
+            "image": "shopify://shop_images/Wild_Hunt_6_912a0e51-2413-45a5-be13-94ce30955fd4.jpg",
             "focus_x": 50,
             "focus_y": 50,
             "overlay": "medium",
@@ -107,14 +179,17 @@
       },
       "block_order": [
         "banner_TDec4P",
-        "banner_zTyfdr",
+        "banner_LyqxJd",
         "banner_UNEFkd",
-        "banner_LyqxJd"
+        "banner_jg9rPL",
+        "banner_4nfC3V",
+        "banner_zTyfdr",
+        "banner_Y6DdUx"
       ],
       "name": "Grid",
       "settings": {
-        "heading": "Daarom geven wij cadeaus!",
-        "subtext": "",
+        "heading": "Tradities & Inspiratie",
+        "subtext": "<p><br/></p>",
         "header_align": "center",
         "display_mode": "slider",
         "slider_navigation": true,
@@ -122,7 +197,7 @@
         "slider_autoplay": false,
         "slider_autoplay_speed": 5,
         "width": "is-align",
-        "columns_desktop": 4,
+        "columns_desktop": 3,
         "columns_tablet": 2,
         "columns_mobile": 1,
         "grid_gap": 0.5,
@@ -157,36 +232,6 @@
         "text_color": "",
         "card_background_color": "#0f1f38",
         "card_text_color": "#ffffff"
-      }
-    },
-    "block_marketing_products_mEpeQx": {
-      "type": "block-marketing-products",
-      "name": "Products",
-      "settings": {
-        "collection": "yule-cadeaus",
-        "heading": "",
-        "card_layout": "vertical",
-        "image_ratio": "portrait",
-        "show_secondary_image": true,
-        "show_vendor": false,
-        "show_badges": true,
-        "show_rating": true,
-        "quick_add": false,
-        "max_products": 24,
-        "only_available": true,
-        "visible_rows": 1,
-        "show_more_text": "",
-        "show_less_text": "",
-        "width": "is-align-wide",
-        "columns_desktop": 4,
-        "columns_tablet": 3,
-        "columns_mobile": 2,
-        "grid_gap": 0.2,
-        "padding_block": 3,
-        "anchor": "",
-        "custom_class": "",
-        "background_color": "#243406",
-        "text_color": "#ffffff"
       }
     },
     "block_marketing_products_B3XeQr": {
@@ -243,7 +288,7 @@
         "text": "",
         "image": "shopify://shop_images/Banner_Kerst2_Nov2026.webp",
         "focus_x": 50,
-        "focus_y": 50,
+        "focus_y": 30,
         "overlay": "none",
         "loading": "lazy",
         "fetchpriority": "auto",
@@ -285,11 +330,41 @@
         "text_color": "#ffffff"
       }
     },
-    "block_marketing_products_Xcpk97": {
+    "block_marketing_products_JXajDK": {
       "type": "block-marketing-products",
       "name": "Products",
       "settings": {
-        "collection": "voor-mannen",
+        "collection": "voor-kinderen",
+        "heading": "",
+        "card_layout": "vertical",
+        "image_ratio": "portrait",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_badges": true,
+        "show_rating": true,
+        "quick_add": false,
+        "max_products": 24,
+        "only_available": true,
+        "visible_rows": 1,
+        "show_more_text": "",
+        "show_less_text": "",
+        "width": "is-align-wide",
+        "columns_desktop": 4,
+        "columns_tablet": 3,
+        "columns_mobile": 2,
+        "grid_gap": 0.2,
+        "padding_block": 3,
+        "anchor": "",
+        "custom_class": "",
+        "background_color": "",
+        "text_color": ""
+      }
+    },
+    "block_marketing_products_MzqHQy": {
+      "type": "block-marketing-products",
+      "name": "Products",
+      "settings": {
+        "collection": "budgetcadeau-tot-50",
         "heading": "",
         "card_layout": "vertical",
         "image_ratio": "portrait",
@@ -319,7 +394,133 @@
       "type": "block-marketing-products",
       "name": "Products",
       "settings": {
-        "collection": "budgetcadeau-tot-50",
+        "collection": "leren-boek",
+        "heading": "",
+        "card_layout": "vertical",
+        "image_ratio": "portrait",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_badges": true,
+        "show_rating": true,
+        "quick_add": false,
+        "max_products": 24,
+        "only_available": true,
+        "visible_rows": 1,
+        "show_more_text": "",
+        "show_less_text": "",
+        "width": "is-align-wide",
+        "columns_desktop": 4,
+        "columns_tablet": 3,
+        "columns_mobile": 2,
+        "grid_gap": 0.2,
+        "padding_block": 3,
+        "anchor": "",
+        "custom_class": "",
+        "background_color": "",
+        "text_color": ""
+      }
+    },
+    "block_marketing_cover_E7KTfV": {
+      "type": "block-marketing-cover",
+      "blocks": {
+        "button_A7bkyW": {
+          "type": "button",
+          "settings": {
+            "text": "",
+            "url": "",
+            "style": "primary",
+            "button_color": "",
+            "button_text_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "button_A7bkyW"
+      ],
+      "name": "Cover",
+      "settings": {
+        "subheading": "",
+        "heading": "",
+        "text": "",
+        "image": "shopify://shop_images/Banner_Sinterklaas_Nov2026.webp",
+        "focus_x": 50,
+        "focus_y": 25,
+        "overlay": "none",
+        "loading": "lazy",
+        "fetchpriority": "auto",
+        "width": "is-align-full",
+        "height": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "anchor": "",
+        "custom_class": ""
+      }
+    },
+    "block_marketing_products_Xcpk97": {
+      "type": "block-marketing-products",
+      "name": "Products",
+      "settings": {
+        "collection": "voor-mannen",
+        "heading": "",
+        "card_layout": "vertical",
+        "image_ratio": "portrait",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_badges": true,
+        "show_rating": true,
+        "quick_add": false,
+        "max_products": 24,
+        "only_available": true,
+        "visible_rows": 1,
+        "show_more_text": "",
+        "show_less_text": "",
+        "width": "is-align-wide",
+        "columns_desktop": 4,
+        "columns_tablet": 3,
+        "columns_mobile": 2,
+        "grid_gap": 0.2,
+        "padding_block": 3,
+        "anchor": "",
+        "custom_class": "",
+        "background_color": "#243406",
+        "text_color": "#ffffff"
+      }
+    },
+    "block_marketing_products_TAhU8y": {
+      "type": "block-marketing-products",
+      "name": "Products",
+      "settings": {
+        "collection": "drinkhoorn",
+        "heading": "",
+        "card_layout": "vertical",
+        "image_ratio": "portrait",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_badges": true,
+        "show_rating": true,
+        "quick_add": false,
+        "max_products": 24,
+        "only_available": true,
+        "visible_rows": 1,
+        "show_more_text": "",
+        "show_less_text": "",
+        "width": "is-align-wide",
+        "columns_desktop": 4,
+        "columns_tablet": 3,
+        "columns_mobile": 2,
+        "grid_gap": 0.2,
+        "padding_block": 3,
+        "anchor": "",
+        "custom_class": "",
+        "background_color": "",
+        "text_color": ""
+      }
+    },
+    "block_marketing_products_AN9Tdc": {
+      "type": "block-marketing-products",
+      "name": "Products",
+      "settings": {
+        "collection": "middeleeuwse-lantaarn-kandelaar",
         "heading": "",
         "card_layout": "vertical",
         "image_ratio": "portrait",
@@ -394,14 +595,19 @@
   },
   "order": [
     "block_marketing_cover_cNKBer",
+    "block_marketing_products_mEpeQx",
     "block_marketing_grid_Jr7BnT",
     "collection-banners",
-    "block_marketing_products_mEpeQx",
     "block_marketing_products_B3XeQr",
     "block_marketing_cover_aEWgR6",
     "block_marketing_products_zKw7DC",
-    "block_marketing_products_Xcpk97",
+    "block_marketing_products_JXajDK",
+    "block_marketing_products_MzqHQy",
     "block_marketing_products_ftHayk",
+    "block_marketing_cover_E7KTfV",
+    "block_marketing_products_Xcpk97",
+    "block_marketing_products_TAhU8y",
+    "block_marketing_products_AN9Tdc",
     "block_collection_top_EUJMJj",
     "block_collection_products_cGRGzb"
   ]

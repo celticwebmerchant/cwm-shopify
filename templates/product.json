@@ -47,15 +47,6 @@
             "show_stock_count": true
           }
         },
-        "doran_back_in_stock_bis_inline_button_RrJJ7D": {
-          "type": "shopify://apps/doran-back-in-stock/blocks/bis-inline-button/aeb93bd4-c112-4bfe-bfbd-9cd73686d06e",
-          "name": "Doran Back-in-stock (Inline Button)",
-          "settings": {
-            "custom_css": "",
-            "is_max_width": true,
-            "max_width": 44
-          }
-        },
         "delivery_iLH8jX": {
           "type": "delivery",
           "settings": {}
@@ -138,7 +129,6 @@
         "price_zBizDd",
         "rockit_sales_manager_timer_wMjnzc",
         "stock_P8dwNk",
-        "doran_back_in_stock_bis_inline_button_RrJJ7D",
         "delivery_iLH8jX",
         "atc_LyVFKC",
         "wishlist_plus_wishlist_pdp_button_HWNNfm",

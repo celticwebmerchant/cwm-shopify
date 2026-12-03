@@ -15,12 +15,12 @@
   "sections": {
     "block_marketing_cover_EyVVzr": {
       "settings": {
-        "image": "shopify://shop_images/Banner_BlackNovember_Zwaarden_Nov2026.jpg"
+        "image": "shopify://shop_images/Banner_Kerst2_Nov2026.jpg"
       },
       "blocks": {
         "button_nXdQMm": {
           "settings": {
-            "url": "shopify://collections/zwaard-kopen"
+            "url": "shopify://collections/yule-cadeaus"
           }
         }
       }
@@ -28,6 +28,11 @@
     "block_marketing_grid_eKTaaA": {
       "settings": {},
       "blocks": {
+        "banner_qUNK67": {
+          "settings": {
+            "heading": "Solden!"
+          }
+        },
         "banner_PH6hGr": {
           "settings": {
             "heading": "Tribe Sale: enkel voor leden"
@@ -42,11 +47,6 @@
           "settings": {
             "heading": "Opnieuw op voorraad!",
             "text": "<p>Bestel nu!</p>"
-          }
-        },
-        "banner_qUNK67": {
-          "settings": {
-            "heading": "Solden!"
           }
         },
         "banner_8pmcRb": {
