@@ -44,8 +44,14 @@ docs/
 docs/*
 private/
 private/*
-.private/
-.private/*
-# LOKAAL / GEVOELIG — niet syncen #
+# LOKAAL — niet syncen (braaf-coding §05-github) #
 ######################
 .claude/
+.nova
+.trash/
+.DS_Store
+.ai/
+.private/
+
+# Cowork-mount: ruis
+.fuse_hidden*

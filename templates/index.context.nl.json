@@ -17,42 +17,42 @@
       "type": "block-marketing-media-text",
       "disabled": true,
       "settings": {
-        "header-73ef49db84471336afd8780dd38688bf": null,
+        "header-5a8288664d89b564a41a6b6312ab4805": null,
         "heading": "",
         "subheading": "",
         "text_align": "center",
-        "header-f29b250bb4c12aca11d2da1f3c1b0c27": null,
+        "header-29525a0e4bac63bec977229014b53661": null,
         "width": "is-align",
         "padding_block": 3,
         "anchor": "",
         "custom_class": "",
-        "header-6d4a81c2be3543c952e6bf1d224b1346": null,
+        "header-1d6048b205ecb05d54c1b42b368f28fd": null,
         "background_color": "",
         "text_color": "",
-        "header-196de3a08bf07e7493d476520b048edb": null,
-        "paragraph-cf14f77e3ea5e1f7c5086fd81544c983": null
+        "header-d592c39a550ed4ca5492d72d1d09bde2": null,
+        "paragraph-4e420564e213f0f3ead5c1af21b91205": null
       },
       "blocks": {
         "image_text_Yan43": {
           "type": "image_text",
           "disabled": false,
           "settings": {
-            "header-c5aa106650a7bbe628387d97664b509b": null,
+            "header-0f5f6e54f2446ff0fca2f7e76fec390b": null,
             "heading": "Vacature magazijnmedewerker ecommerce",
             "text": "<p>Heb jij een passie voor Vikingen, middeleeuwen, reenactment of historische festivals? En steek je graag je handen uit de mouwen? Dan zoeken wij jou!<br/><br/></p>",
             "cta_text": "Lees verder",
             "cta_url": "shopify://pages/vacatures",
             "cta_style": "primary",
-            "header-a0e280d71fbf5a1f62ede1c025f29846": null,
+            "header-dcad81b5731221da16b0c0c98f571d4c": null,
             "image": "shopify://shop_images/DSC04118_cf3484d1-f7b0-45ea-a8a6-7049962f2993.jpg",
             "image_height": "portrait",
             "focus_x": 25,
             "focus_y": 30,
-            "header-6d1e8180046a9c6ddc0a7b2104322185": null,
+            "header-0d349fe69751075b62590217a0552299": null,
             "image_position": "left",
             "image_width": "40",
             "vertical_alignment": "center",
-            "header-0a0aae2cd416106b81a2d54cbda68095": null,
+            "header-5e4dbc0e8f17cd762348b0c0fff3a1b9": null,
             "background_color": "#0f1f38",
             "text_color": "#f8f8f8",
             "button_color": "",
@@ -67,13 +67,13 @@
     },
     "block_marketing_cover_EyVVzr": {
       "settings": {
-        "image": "shopify://shop_images/Banner_BlackNovember_Kleding_Nov2026.jpg",
+        "image": "shopify://shop_images/Banner_BlackNovember_Zwaarden_Nov2026.jpg",
         "focus_x": 50
       },
       "blocks": {
         "button_nXdQMm": {
           "settings": {
-            "url": "shopify://collections/kleding"
+            "url": "shopify://collections/zwaard-kopen"
           }
         }
       }
@@ -85,17 +85,17 @@
           "type": "banner",
           "disabled": false,
           "settings": {
-            "header-d15c57408924bf338585a676453b0273": null,
+            "header-7c668be3c1128c0b2c47c13f18c75c2e": null,
             "label": "Vacatures",
             "heading": "Wij zoeken jou!",
             "text": "",
             "link_url": "shopify://pages/vacatures",
-            "header-c6d14393534136176556df24a01304a4": null,
+            "header-3c6a9d6759965373da4194524e1806a9": null,
             "image": "shopify://shop_images/DSC06560_ef3662c0-ef5b-4f7d-8593-4b73e50bdeec.jpg",
             "focus_x": 50,
             "focus_y": 50,
             "overlay": "light",
-            "header-e05be2c82518e7600ce57f40bcbbe6fa": null,
+            "header-2e3ba22379c3f529839a4d26e48c51f5": null,
             "design": "blue"
           }
         }

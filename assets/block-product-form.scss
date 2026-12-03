@@ -97,10 +97,6 @@
     .invisible-while-loading {
       visibility: hidden;
     }
-
-    .wc_wl_bis_btn {
-      opacity: 0;
-    }
   }
 }
 
@@ -111,9 +107,4 @@
 .show-while-loading {
   opacity: 0;
   pointer-events: none;
-}
-
-// App-specific fixes
-.wc_wl_bis_btn {
-  transition: opacity 150ms ease;
 }

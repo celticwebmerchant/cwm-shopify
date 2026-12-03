@@ -17,11 +17,9 @@
   'use strict';
 
   /* ------------------------------------------------------------------------
-     DEV-GATE (tijdelijk) — ?dev=klaviyo-bis aan, ?dev=off uit, per sessie
-     Verwijderen bij livegang: DEV_GATE op false + de {% style %}-regel
-     in de section.
+     Debug — ?dev=klaviyo-bis zet console-logging aan (blijft hangen per
+     sessie, ?dev=off zet uit). In de theme editor staat logging altijd aan.
      ------------------------------------------------------------------------ */
-  var DEV_GATE = true;
   var DEV_KEY = 'cwm-dev';
   var DEV_VALUE = 'klaviyo-bis';
 
@@ -38,8 +36,6 @@
   }
 
   var isDev = devActive();
-  if (DEV_GATE && !isDev) return;
-  document.documentElement.classList.add('is-dev-klaviyo-bis');
 
   /* ------------------------------------------------------------------------
      Config
@@ -57,6 +53,36 @@
     args.unshift('[klaviyo-bis]');
     console.log.apply(console, args);
   }
+
+  /* ------------------------------------------------------------------------
+     Locale-shim voor Klaviyo's productlookup
+     Klaviyo haalt de voorraad op via een bare "/products/<handle>.js". Op een
+     secundaire markt/taal (/en-int/, /de/, …) is de handle vertaald en
+     bestaat hij niet op de root → 404 → Klaviyo plaatst geen BIS-knop.
+     We zetten Shopify.routes.root ervoor; draait vóór Klaviyo (defer).
+     ------------------------------------------------------------------------ */
+  (function () {
+    var root = (window.Shopify && window.Shopify.routes && window.Shopify.routes.root) || '/';
+    if (root === '/' || typeof window.fetch !== 'function' || window.fetch.cwmLocaleShim) return;
+    var PRODUCT_JS = /^\/products\/[^\/]+\.js$/;
+    var nativeFetch = window.fetch;
+    var shimmed = function (input, init) {
+      try {
+        var raw = typeof input === 'string' ? input : (input instanceof URL ? input.href : null);
+        if (raw) {
+          var url = new URL(raw, location.href);
+          if (url.origin === location.origin && PRODUCT_JS.test(url.pathname)) {
+            url.pathname = root + url.pathname.slice(1);
+            log('productlookup via', url.pathname);
+            input = url.href;
+          }
+        }
+      } catch (e) {}
+      return nativeFetch.call(window, input, init);
+    };
+    shimmed.cwmLocaleShim = true;
+    window.fetch = shimmed;
+  })();
 
   // Eigen trigger: voorkom sprong naar boven door href="#"; Klaviyo zelf
   // blijft de klik ontvangen (geen stopPropagation).

@@ -7,8 +7,9 @@ Contract: docs/showcase.md
 
 FEATURES:
 - Uses product from context (product page) or the product setting
-- Proof phase: scans all showcases for this product. Later: product metafield
-  showcase.showcases (reverse index kept by the app)
+- Reads the reverse index only (app-owned product metafield
+  $app:showcase.showcases, kept by the Showcase app); no scan fallback.
+  Every indexed showcase is checked to really contain the product.
 - Hidden when the product is in no showcase
 - Clicking a showcase opens it in a modal (fetched via the Section Rendering
   API from the showcase page), so the shopper stays on the product page

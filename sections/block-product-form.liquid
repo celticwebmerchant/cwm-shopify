@@ -84,7 +84,7 @@ DEPENDENCIES:
 										{%- render 'html-product-variant_picker', product: p, threshold_dropdown: block.settings.threshold_dropdown -%}
 
 									{%- when 'notify' -%}
-										{%- render 'html-product-notify', product: p -%}
+										{%- comment -%} Legacy (oude BIS-app): rendert niets meer. Klaviyo back in stock zit in het ATC-blok (html-product-atc). {%- endcomment -%}
 
 									{%- when 'stock' -%}
 										<div data-fragment-update="stock">
@@ -424,7 +424,7 @@ DEPENDENCIES:
 		},
 		{
 			"type": "notify",
-			"name": "Back in stock",
+			"name": "Back in stock (legacy)",
 			"limit": 1,
 			"settings": []
 		},
@@ -840,7 +840,6 @@ DEPENDENCIES:
 				{ "type": "price" },
 				{ "type": "description" },
 				{ "type": "variant_picker" },
-				{ "type": "notify" },
 				{ "type": "upsell" },
 				{ "type": "stock" },
 				{ "type": "atc" },

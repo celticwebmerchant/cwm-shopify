@@ -104,7 +104,8 @@
   {%- comment -%}
     Notify: Klaviyo back in stock (sibling, not updated).
     Zichtbaar via CSS zodra .product-atc__form niet .is-available is.
-    Klaviyo plaatst hier zijn eigen knop en verbergt deze <a>.
+    Klaviyo plaatst hier zijn eigen knop en verbergt deze <a>; de <a> is
+    alleen plaatshouder (geen eigen vlak, zie theme-ux-product.scss).
     Vertaling van knop + popup: section block-embed-klaviyo-bis.
     data-variant-id wordt bijgewerkt door de product:updated-listener hieronder.
   {%- endcomment -%}
@@ -174,78 +175,3 @@
     });
   });
 </script>
-
-<!-- <script>
-  function swymCallbackFn(swat) {
-    // your API calls go here
-    attachNotifyMeEvents();
-    function attachNotifyMeEvents() {
-      var swymNotifyMeBtn = document.querySelectorAll(".swym-custom-watchlist");
-      swymNotifyMeBtn.forEach(function(btn) {
-        btn.addEventListener("click", addToWatchlist);
-        btn.classList.add("swym-loaded");
-      });
-    }
-    function addToWatchlist(eventObj) {
-      eventObj.preventDefault();
-      var productId = +eventObj.target.getAttribute("data-product-id");
-      var variantId = +eventObj.target.getAttribute("data-variant-id");
-      var du = eventObj.target.getAttribute("data-url");
-      var params = {
-        empi: productId,
-        epi: variantId,
-        du: du
-      };
-      swat.getProductDetails(params, function(productJSON) {
-        productJSON.variants.forEach(function(v) {
-          if (v.id == variantId) {
-            params.pr = SwymUtils.formatProductPrice(v.price);
-            params.iu = productJSON.featured_image;
-            params.et = 8;
-            swat.addToWatchList(eventObj, params, function(e) {
-              console.log("Subscribed to product!", e);
-            }); // Shows Subscribe me.
-            return;
-          }
-        });
-      });
-    }
-  }
-  if (!window.SwymCallbacks) {
-    window.SwymCallbacks = [];
- }
-  window.SwymCallbacks.push(swymCallbackFn);
-</script>
-
-<script>
-  // Cookie consent fallback for wishlist/notify buttons
-  // Swym adds .swym-loaded class after consent - if missing, show message or reset consent
-  (function(){
-    
-    const $atc = document.querySelector('.product-atc[data-product-atc]');
-    if($atc){
-      $atc.addEventListener('click', (e) => {
-        const btn = e.target.closest('#custom-wishlist-button, #custom-notify-button');
-        if (!btn) return;
-        
-        // If Swym is loaded, let it handle everything
-        if (btn.classList.contains('swym-loaded')) return;
-        
-        // No consent yet - block action
-        e.preventDefault();
-        e.stopImmediatePropagation();
-        
-        // Option 1: Reset consent cookie and reload to show banner again
-        //document.cookie = '_tracking_consent=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
-        //window.location.reload();
-        
-        // Option 2: Show custom message (uncomment if you prefer this)
-        // alert('{{ 'product.consent_required' | t | default: 'Please accept cookies to use this feature.' }}');
-      }, true);
-    }
-    
-    
-  })();
-</script> -->
-
-

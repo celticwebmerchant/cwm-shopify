@@ -16,7 +16,7 @@
           "type": "button",
           "settings": {
             "text": "Shop nu",
-            "url": "shopify://collections/kleding",
+            "url": "shopify://collections/zwaard-kopen",
             "style": "outline",
             "button_color": "#ffffff",
             "button_text_color": ""
@@ -28,10 +28,10 @@
       ],
       "name": "Cover",
       "settings": {
-        "subheading": "Black November: korting op kleding",
+        "subheading": "Black November: korting op alle wapens",
         "heading": "Alleen deze week!",
         "text": "",
-        "image": "shopify://shop_images/Banner_BlackNovember_Kleding_Nov2026.jpg",
+        "image": "shopify://shop_images/Banner_BlackNovember_Zwaarden_Nov2026.jpg",
         "focus_x": 50,
         "focus_y": 50,
         "overlay": "light",
@@ -67,9 +67,9 @@
           "settings": {
             "label": "",
             "heading": "Tribe Sale: alleen voor leden",
-            "text": "<p>Middeleeuwse zwaarden</p>",
+            "text": "<p>Middeleeuwse helmen</p>",
             "link_url": "shopify://collections/tribe-sale-members-only",
-            "image": "shopify://shop_images/DSC08770_8926361d-e10a-415f-8526-399d393a958b.jpg",
+            "image": "shopify://shop_images/DSC08013_87e1382b-7a0d-41a4-9035-8874c74c6346.jpg",
             "focus_x": 50,
             "focus_y": 50,
             "overlay": "light",

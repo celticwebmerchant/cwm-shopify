@@ -39,3 +39,8 @@ private/*
 
 # SCSS files #
 *.scss
+
+# LOKAAL — niet naar Shopify #
+.ai/*
+.private/*
+.trash/*

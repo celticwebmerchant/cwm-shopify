@@ -17,11 +17,11 @@
       "type": "block-marketing-testimonials",
       "disabled": false,
       "settings": {
-        "header-777ad19a26424f348d486e71037e90e7": null,
+        "header-28ef420d76eda9a664dd7802680f1a08": null,
         "heading": "",
         "subheading": "",
         "text_align": "center",
-        "header-8bef0aec5d802e9932920d402717003b": null,
+        "header-d8be2cf076a010bc44f06dda000d740a": null,
         "alignment": "center",
         "quote_style": "boxed",
         "display_mode": "grid",
@@ -29,7 +29,7 @@
         "slider_pagination": false,
         "slider_autoplay": false,
         "slider_autoplay_speed": 5,
-        "header-a4e41e5fcd7bc57cdf70b7d4ef634f40": null,
+        "header-9e990efbda798decba3f5f30a61dbe1f": null,
         "width": "is-align-wide",
         "columns_desktop": 2,
         "columns_tablet": 2,
@@ -38,11 +38,11 @@
         "padding_block": 3,
         "anchor": "",
         "custom_class": "",
-        "header-d783f320d3dadd3b0a1388598bd54e78": null,
+        "header-a3f603cd2c164818168f55efd80d5d19": null,
         "background_color": "",
         "text_color": "",
-        "header-e1bf1d205096eb6b1d8d88e2f472d5e7": null,
-        "paragraph-aa9f9d6edac8c92148a5caae3cb14662": null
+        "header-907c83a23e2a919a96604a203c711d37": null,
+        "paragraph-61f308e5fe44b01c8a1c57be99e7ea9e": null
       },
       "blocks": {
         "testimonial_fFDRz": {
@@ -88,13 +88,13 @@
     },
     "block_marketing_cover_EyVVzr": {
       "settings": {
-        "image": "shopify://shop_images/Banner_BlackNovember_Kleding_Nov2026.jpg",
+        "image": "shopify://shop_images/Banner_BlackNovember_Zwaarden_Nov2026.jpg",
         "focus_x": 50
       },
       "blocks": {
         "button_nXdQMm": {
           "settings": {
-            "url": "shopify://collections/kleding"
+            "url": "shopify://collections/zwaard-kopen"
           }
         }
       }

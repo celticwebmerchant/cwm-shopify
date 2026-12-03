@@ -17,10 +17,9 @@ FEATURES:
 - Strikt afgebakend: alleen de BIS-knop en het BIS-formulier (form ID setting)
 - Theme editor: console-melding voor bronteksten die niet gevonden worden
 
-DEV-GATE (tijdelijk):
-- Alleen actief met ?dev=klaviyo-bis (blijft hangen per sessie,
-  ?dev=off zet uit). Zonder gate blijft de trigger verborgen.
-- Gate verwijderen = de {% style %}-regel hieronder + DEV_GATE in de JS.
+DEBUG:
+- ?dev=klaviyo-bis zet console-logging aan (blijft hangen per sessie,
+  ?dev=off zet uit); in de theme editor staat logging altijd aan.
 
 DEPENDENCIES:
 - block-embed-klaviyo-bis.min.js
@@ -30,12 +29,6 @@ DEPENDENCIES:
 {%- endcomment -%}
 
 {%- if template.name == 'product' -%}
-	{% style %}
-		html:not(.is-dev-klaviyo-bis) .product-atc__notify--klaviyo {
-			display: none !important;
-		}
-	{% endstyle %}
-
 	<script type="application/json" data-klaviyo-bis-config>
 		{
 			"primary": {{ request.locale.primary | json }},
