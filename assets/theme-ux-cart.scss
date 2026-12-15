@@ -133,13 +133,19 @@
 
 .cart-item-product__option {
   display: flex;
-  gap: 0.25em;
+  flex-wrap: wrap;
+  gap: 0 0.25em;
   font-size: 0.8em;
   opacity: 0.75;
 }
 
 .cart-item-product__option dt {
   font-weight: 500;
+}
+
+.cart-item-product__option dd {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .cart-item-product__discounts {

@@ -91,15 +91,36 @@
                 {%- for property in item.properties -%}
                   {%- assign property_first_char = property.first | slice: 0 -%}
                   {%- if property.last != blank and property_first_char != '_' -%}
+                    {%- liquid
+                      assign property_label = property.first
+                      assign property_value = property.last
+                      comment
+                        Gift card recipient: Shopify's property names are fixed (renaming them
+                        breaks delivery), so only the displayed label is translated
+                      endcomment
+                      if item.product.gift_card?
+                        case property.first
+                          when 'Recipient email'
+                            assign property_label = settings.t_giftcard_email
+                          when 'Recipient name'
+                            assign property_label = settings.t_giftcard_name
+                          when 'Message'
+                            assign property_label = settings.t_giftcard_message
+                          when 'Send on'
+                            assign property_label = settings.t_giftcard_send_on
+                            assign property_value = property.last | date: format: 'date'
+                        endcase
+                      endif
+                    -%}
                     <div class="cart-item-product__option">
-                      <dt>{{ property.first }}:</dt>
+                      <dt>{{ property_label }}:</dt>
                       <dd>
                         {%- if property.last contains '/uploads/' -%}
                           <a href="{{ property.last }}" target="_blank" rel="noopener">
                             {{ property.last | split: '/' | last }}
                           </a>
                         {%- else -%}
-                          {{ property.last }}
+                          {{ property_value | escape_once }}
                         {%- endif -%}
                       </dd>
                     </div>
