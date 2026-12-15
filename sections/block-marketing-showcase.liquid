@@ -19,7 +19,7 @@ RELATED (setting "related_style" + showcase_line + showcase.related_mode):
   thematic/editorial — no shared products needed; products = showcases
   sharing products. Setting "related_source": line_or_products (default),
   line only, products only. A line shows its members in line order, headed
-  by the line title.
+  by the line title. A line without other members counts as no line.
 - related_mode on the showcase: auto (default) or off (never).
 - Clicking one swaps the showcase in place (Section Rendering API on the
   showcase page) with a "back to …" button — block-marketing-showcase.js.
@@ -96,9 +96,9 @@ DEPENDENCIES:
 
 		comment
 			Related: off → none. Otherwise the showcase's line (showcase_line,
-			one line per showcase) → the other members in line order. No line →
-			auto: showcases sharing products, sorted by overlap via an inverted
-			rank key. Entries are '<rank>~~<card html>': cards are rendered from
+			one line per showcase) → the other members in line order. No line, or
+			no other (published) members in it → auto: showcases sharing products,
+			sorted by overlap via an inverted rank key. Entries are '<rank>~~<card html>': cards are rendered from
 			the objects at hand, never via shop.metaobjects.showcase[handle]
 			(Shopify allows only 20 handle lookups per page; more = Liquid error).
 			Liquid loops see at most 50 entries without paginate: the line lookup
@@ -135,7 +135,16 @@ DEPENDENCIES:
 					assign related_keys = related_keys | append: rank | append: '~~' | append: card_html | append: '§§'
 				endfor
 				assign related_list = related_keys | split: '§§'
-			elsif related_source != 'line'
+				comment
+					Alone in its line: treat as no line, so the fallback below runs
+					and the heading isn't the line title
+				endcomment
+				if related_keys == ''
+					assign showcase_line = nil
+				endif
+			endif
+
+			if showcase_line == nil and related_source != 'line'
 				comment
 					Auto via the reverse index: for each product of this showcase
 					(≤ 20 dots), the showcases that product is in. Pass 1 counts
