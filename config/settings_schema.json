@@ -283,49 +283,49 @@
         "type": "text",
         "id": "t_giftcard_toggle",
         "label": "Toggle label",
-        "default": "Stuur deze cadeaukaart naar iemand anders"
+        "default": "Send this gift card to someone else"
       },
       {
         "type": "text",
         "id": "t_giftcard_email",
         "label": "Recipient email label",
-        "default": "E-mailadres ontvanger"
+        "default": "Recipient email"
       },
       {
         "type": "text",
         "id": "t_giftcard_name",
         "label": "Recipient name label",
-        "default": "Naam ontvanger"
+        "default": "Recipient name"
       },
       {
         "type": "text",
         "id": "t_giftcard_message",
         "label": "Message label",
-        "default": "Persoonlijk bericht"
+        "default": "Personal message"
       },
       {
         "type": "text",
         "id": "t_giftcard_send_on",
         "label": "Send on label",
-        "default": "Verzenddatum"
+        "default": "Send on"
       },
       {
         "type": "text",
         "id": "t_giftcard_send_on_hint",
         "label": "Send on hint",
-        "default": "Laat leeg om direct na aankoop te versturen"
+        "default": "Leave empty to send right after purchase"
       },
       {
         "type": "text",
         "id": "t_giftcard_optional",
         "label": "Optional suffix",
-        "default": "optioneel"
+        "default": "optional"
       },
       {
         "type": "text",
         "id": "t_giftcard_error_email",
         "label": "Invalid email error",
-        "default": "Vul een geldig e-mailadres in"
+        "default": "Enter a valid email address"
       },
       {
         "type": "header",
@@ -339,91 +339,91 @@
         "type": "text",
         "id": "t_giftcard_page_title",
         "label": "Page title",
-        "default": "Je cadeaukaart van [value]"
+        "default": "Your gift card of [value]"
       },
       {
         "type": "text",
         "id": "t_giftcard_page_balance_label",
         "label": "Balance label",
-        "default": "Saldo"
+        "default": "Balance"
       },
       {
         "type": "text",
         "id": "t_giftcard_page_initial_value",
         "label": "Initial value line",
-        "default": "van [value]"
+        "default": "of [value]"
       },
       {
         "type": "text",
         "id": "t_giftcard_page_valid_until",
         "label": "Valid until line",
-        "default": "geldig tot [date]"
+        "default": "valid until [date]"
       },
       {
         "type": "text",
         "id": "t_giftcard_page_expired",
         "label": "Expired badge",
-        "default": "Deze cadeaukaart is verlopen"
+        "default": "This gift card has expired"
       },
       {
         "type": "text",
         "id": "t_giftcard_page_disabled",
         "label": "Disabled badge",
-        "default": "Deze cadeaukaart is niet meer actief"
+        "default": "This gift card is no longer active"
       },
       {
         "type": "text",
         "id": "t_giftcard_page_for",
         "label": "Recipient line",
-        "default": "Voor [name]"
+        "default": "For [name]"
       },
       {
         "type": "text",
         "id": "t_giftcard_page_from",
         "label": "Sender line",
-        "default": "van [name]"
+        "default": "from [name]"
       },
       {
         "type": "text",
         "id": "t_giftcard_page_code_label",
         "label": "Code label",
-        "default": "Je code"
+        "default": "Your code"
       },
       {
         "type": "text",
         "id": "t_giftcard_page_copy",
         "label": "Copy button",
-        "default": "Kopieer code"
+        "default": "Copy code"
       },
       {
         "type": "text",
         "id": "t_giftcard_page_copied",
         "label": "Copied status",
-        "default": "Code gekopieerd"
+        "default": "Code copied"
       },
       {
         "type": "text",
         "id": "t_giftcard_page_how_to",
         "label": "How to use",
-        "default": "Vul de code in bij het afrekenen. Je saldo blijft op de kaart staan tot het helemaal is gebruikt."
+        "default": "Enter the code at checkout. Your balance stays on the card until it is fully used."
       },
       {
         "type": "text",
         "id": "t_giftcard_page_shop",
         "label": "Shop button",
-        "default": "Naar de winkel"
+        "default": "Go to the shop"
       },
       {
         "type": "text",
         "id": "t_giftcard_page_qr_alt",
         "label": "QR code alt text",
-        "default": "QR-code van deze cadeaukaart"
+        "default": "QR code for this gift card"
       },
       {
         "type": "text",
         "id": "t_giftcard_page_wallet_alt",
         "label": "Apple Wallet alt text",
-        "default": "Toevoegen aan Apple Wallet"
+        "default": "Add to Apple Wallet"
       }
     ]
   },
