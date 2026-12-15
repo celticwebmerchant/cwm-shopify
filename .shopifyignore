@@ -41,6 +41,7 @@ private/*
 *.scss
 
 # LOKAAL — niet naar Shopify #
+.notes/*
 .ai/*
 .private/*
 .trash/*

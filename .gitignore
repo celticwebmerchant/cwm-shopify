@@ -50,6 +50,10 @@ private/*
 .nova
 .trash/
 .DS_Store
+# .notes/ reist niet mee: klantrepo (CWM), geen Braaf-organisatie
+.notes/
+.notes/secrets/
+# oude namen, vangnet voor een oude stash of branch
 .ai/
 .private/
 
